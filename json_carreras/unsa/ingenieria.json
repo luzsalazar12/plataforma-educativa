@@ -1,0 +1,264 @@
+{
+    "carreras": [
+    {
+        "title": "INGENIERIA CIVIL",
+        "sections": [
+            {
+            "title": "Primer año",
+            "links": [
+                { "text": "Algebra lineal y Geometria Analítica ", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=algebraI.json" },
+                { "text": "Analisis Matemático I", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=AMI_I.json" },
+                { "text": "Sistemas de Representación", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=quimica.json" },
+                { "text": "Física I", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=fundamInform.json" },
+                { "text": "Química General", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=sufOralEsc.json" },
+                { "text": "Informática", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=ingles.json" }          
+            ]
+            },
+            {
+            "title": "Segundo año",
+            "links": [
+                { "text": "Análisis Matemático II", "href": "" },
+                { "text": "Mecánica", "href": "" },
+                { "text": "Probabilidad y Estadistica", "href": "" },
+                { "text": "Estabilidad I", "href": "" },
+                { "text": "Matemática Aplicada", "href": "" },
+                { "text": "Física II", "href": "" },
+                { "text": "Estabilidad II", "href": "" },
+                { "text": "Sistemas de Representación Aplicada", "href": "" }
+            ]
+            },
+            {
+            "title": "Tercer año",
+            "links": [
+                { "text": "Hidráulica General", "href": "" },
+                { "text": "Estabilidad III", "href": "" },
+                { "text": "Geotecnia I", "href": "" },
+                { "text": "Topografía I", "href": "" },
+                { "text": "Materiales", "href": "" },
+                { "text": "Geotecnia II", "href": "" },
+                { "text": "Instalaciones de Edificios I", "href": "" },
+                { "text": "Topografía II", "href": "" }
+            ]
+            },{
+                "title": "cuarto año",
+                "links": [
+                    { "text": "Vias de Comunicaciones I", "href": "" },
+                    { "text": "Hormigón Armado I", "href": "" },
+                    { "text": "Construcciones Metálicas y de Madera", "href": "" },
+                    { "text": "Instalaciones de Eificios II", "href": "" },
+                    { "text": "Hidráulica Aplicada ", "href": "" },
+                    { "text": "Vías de Comunicaciones II", "href": "" },
+                    { "text": "Hormigón Armado II", "href": "" },
+                    { "text": "Derecho en Ingeniería", "href": "" } 
+                    ]
+                    },
+                {
+                "title": "Quinto año",
+                "links": [
+                    { "text": "Fundaciones", "href": "" },
+                    { "text": "Construccion de Edificios ", "href": "" },
+                    { "text": "Economía y Administración de Obra I", "href": "" },
+                    { "text": "Estructuras Laminares", "href": "" },
+                    { "text": "Higiene y Seguridad en el Trabajo", "href": "" },
+                    { "text": "Ingenieria Sanitaria y del Medio Ambiente", "href": "" },
+                    { "text": "Economía y Administración de Obra II", "href": "" },
+                    { "text": "Electiva Social o Humanística", "href": "" }
+                ]
+                }
+        ]   
+    },
+    {
+        "title": "INGENIERIA INDUSTRIAL",
+        "sections": [
+            {
+            "title": "Primer año",
+            "links": [
+                { "text": "Algebra lineal y Geometria Analítica ", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=algebraI.json" },
+                { "text": "Analisis Matemático I", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=AMI_I.json" },
+                { "text": "Sistemas de Representación", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=quimica.json" },
+                { "text": "Física I", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=fundamInform.json" },
+                { "text": "Química General", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=sufOralEsc.json" },
+                { "text": "Informática", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=ingles.json" }          
+            ]
+            },
+            {
+            "title": "Segundo año",
+            "links": [
+                { "text": "Análisis Matemático II", "href": "" },
+                { "text": "Química para Ingeniería Industrial", "href": "" },
+                { "text": "Probabilidad y Estadistica", "href": "" },
+                { "text": "Estabilidad y Resistencia de Materiales", "href": "" },
+                { "text": "Física II", "href": "" },
+                { "text": "Estadística Experimental", "href": "" },
+                { "text": "Termodinámica I", "href": "" },
+                { "text": "Matemática Aplicada", "href": "" }
+            ]
+            },
+            {
+            "title": "Tercer año",
+            "links": [
+                { "text": "Electrónica", "href": "" },
+                { "text": "Termodinámica II", "href": "" },
+                { "text": "Teoria General de Sistemas", "href": "" },
+                { "text": "Microeconomía", "href": "" },
+                { "text": "Mecanismos y Tenología Mecánica", "href": "" },
+                { "text": "Fundamentos de las Operaciones ", "href": "" },
+                { "text": "Organización Industrial I", "href": "" },
+                { "text": "Macroeconomía", "href": "" }
+            ]
+            },
+            {
+            "title": "cuarto año",
+            "links": [
+                { "text": "Organización Industrial II", "href": "" },
+                { "text": "Costos Industrial", "href": "" },
+                { "text": "Operaciones Industrial", "href": "" },
+                { "text": "Construcciones Industrial", "href": "" },
+                { "text": "Investigación Operativa", "href": "" },
+                { "text": "Formulación y Evaluación de Proyectos ", "href": "" },
+                { "text": "Ingenieria de Planta", "href": "" },
+                { "text": "Materiales Industrial", "href": "" },
+                { "text": "Instrumentación y Control Automático", "href": "" }
+                ]
+                },
+            {
+            "title": "Quinto año",
+            "links": [
+                { "text": "Gestión Ambiental", "href": "" },
+                { "text": "Industrias", "href": "" },
+                { "text": "Derecho para Ingenieros", "href": "" },
+                { "text": "Gestión Estratégica", "href": "" },
+                { "text": "Gestion de la Calida", "href": "" },
+                { "text": "Relaciones Humanas", "href": "" },
+                { "text": "Higiene y Seguridad Industrial", "href": "" }
+            ]
+            }
+        ]
+    },
+    {
+        "title": "INGENIERIA QUIMICA",
+        "sections": [
+            {
+            "title": "Primer año",
+            "links": [
+                { "text": "Algebra lineal y Geometria Analítica ", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=algebraI.json" },
+                { "text": "Analisis Matemático I", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=AMI_I.json" },
+                { "text": "Sistemas de Representación", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=quimica.json" },
+                { "text": "Física I", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=fundamInform.json" },
+                { "text": "Química General", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=sufOralEsc.json" },
+                { "text": "Informática", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=ingles.json" }          
+            ]
+            },
+            {
+            "title": "Segundo año",
+            "links": [
+                { "text": "Análisis Matemático II", "href": "" },
+                { "text": "Termodinámica I", "href": "" },
+                { "text": "Análisis Numérico", "href": "" },
+                { "text": "Física II", "href": "" },
+                { "text": "Química Inorgánica", "href": "" },
+                { "text": "Termodinámica II", "href": "" }
+            ]
+            },
+            {
+            "title": "Tercer año",
+            "links": [
+                { "text": "Química Orgánica", "href": "" },
+                { "text": "Fisico Química", "href": "" },
+                { "text": "Fenómenos de Transporte", "href": "" },
+                { "text": "Cinética Química", "href": "" },
+                { "text": "Química Analítica e Instrumental", "href": "" },
+                { "text": "Operaciones Unitarias I", "href": "" }
+            ]
+            },
+            {
+            "title": "cuarto año",
+            "links": [
+                { "text": "Diseño de Procesos", "href": "" },
+                { "text": "Operaciones Unitarias II", "href": "" },
+                { "text": "Gestión de la Empresa ", "href": "" },
+                { "text": "Diseño Mecánico de Equipos", "href": "" },
+                { "text": "Operaciones y Procesos", "href": "" },
+                { "text": "Fundamentos de Biotecnología", "href": "" }
+                ]
+                },
+            {
+            "title": "Quinto año",
+            "links": [
+                { "text": "Servicios Auxiliares", "href": "" },
+                { "text": "Instrumentación y Control de Procesos", "href": "" },
+                { "text": "Producción Limpia", "href": "" },
+                { "text": "Instalaciones Eléctricas", "href": "" }
+            ]
+        }
+        ]
+    },
+    {
+        "title": "INGENIERIA ELECTROMECÁNICA",
+        "sections": [
+            {
+            "title": "Primer año",
+            "links": [
+                { "text": "Algebra lineal y Geometria Analítica ", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=algebraI.json" },
+                { "text": "Analisis Matemático I", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=AMI_I.json" },
+                { "text": "Sistemas de Representación", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=quimica.json" },
+                { "text": "Física I", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=fundamInform.json" },
+                { "text": "Química General", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=sufOralEsc.json" },
+                { "text": "Informática", "href": "plantilla_MatDoc.html?carrera=ingenieria-informatica&materia=ingles.json" }          
+            ]
+            },
+            {
+            "title": "Segundo año",
+            "links": [
+                { "text": "Análisis Matemático II", "href": "" },
+                { "text": "Introducción a los Circuitos Eléctricos", "href": "" },
+                { "text": "Probabilidad y Estadistica", "href": "" },
+                { "text": "Resistencia de Materiales", "href": "" },
+                { "text": "Física II", "href": "" },
+                { "text": "Matemática Aplicada", "href": "" },
+                { "text": "Termodinámica ", "href": "" },
+                { "text": "Sistemas de Representación Aplicada", "href": "" }
+            ]
+            },
+            {
+            "title": "Tercer año",
+            "links": [
+                { "text": "Mecánica", "href": "" },
+                { "text": "Mecánica de los Fluidos", "href": "" },
+                { "text": "Sistemas y Señales I", "href": "" },
+                { "text": "Mediciones Eléctricas", "href": "" },
+                { "text": "Sistemas y Señales II", "href": "" },
+                { "text": "Electromagnetismo", "href": "" },
+                { "text": "Estadística Experimental", "href": "" },
+                { "text": "Electrónica Analógica", "href": "" }
+            ]
+            },
+            {
+            "title": "cuarto año",
+            "links": [
+                { "text": "Electrónica Digital", "href": "" },
+                { "text": "Elementos de Máquinas ", "href": "" },
+                { "text": "Electrónica Industrial ", "href": "" },
+                { "text": "Máquinas Térmicas e Hidráulicas", "href": "" },
+                { "text": "Instalaciones Eléctricas", "href": "" },
+                { "text": "Materiales", "href": "" },
+                { "text": "Máquinas Eléctricas", "href": "" },
+                { "text": "Instrumentación y Control Automático", "href": "" } 
+                ]
+                },
+            {
+            "title": "Quinto año",
+            "links": [
+                { "text": "Mecanismos y Tenología Mecánica", "href": "" },
+                { "text": "Derecho para Ingenieros", "href": "" },
+                { "text": "Gestion Ambiental", "href": "" },
+                { "text": "Economía y Organización Industrial", "href": "" },
+                { "text": "Higiene y Seguridad Industrial", "href": "" }
+            ]
+        }
+        ]
+    }
+
+
+]
+}

@@ -1,0 +1,271 @@
+[
+    {
+        "tipo": "resumen",
+        "titulo": "Unidad 1 - HARDWARE y SOFTWARE",
+        "profesor": "Profesor: Nancy Lucero",
+        "descripcion": "Descripcion: Unidad 1, resumen de hardware y software",
+        "enlace": "https://docs.google.com/document/d/1C4yDTprMtvwv_eDREJJczxdFdJ3Q65u_/edit?usp=sharing&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "resumen",
+        "titulo": "Unidad 1 - Arquitectura del Ordenador",
+        "profesor": "Profesor: Mariano Pages",
+        "descripcion": "Descripcion: Unidad 1   - Arquitectura del Ordenador resumen",
+        "enlace": "https://docs.google.com/document/d/1lp2indBHYTty84CeXv4yR64QRHOa4oQl/edit?usp=sharing&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "resumen",
+        "titulo": "Unidad 2 - Algoritmos",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Unidad 2 - Algoritmos resumen",
+        "enlace": "https://docs.google.com/document/d/1vAw413G_NisdmxohnSk1HzO1h3IboNlr/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "resumen",
+        "titulo": "Unidad 3 - Programacion - Resumen de teoria II",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Unidad 3 - Programacion - Resumen de teoria II",
+        "enlace": "https://docs.google.com/document/d/1UNkj9MWEvi1sVd12BQsfy3dfS_DAkDUo/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "resumen",
+        "titulo": "Unidad 3 - Programacion - Resumen de teoria I",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Unidad 3 - Programacion - Resumen de teoria I",
+        "enlace": "https://docs.google.com/document/d/1zLSaro93pyaabXrWMjJotFC942w-zUzD/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "resumen",
+        "titulo": "Unidad 4 - Vectores",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Unidad 4 - Vectores resumen",
+        "enlace": "https://docs.google.com/document/d/1d7KIP0oDz55ow8uIIfa7U_g3nDTY0YVc/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "resumen",
+        "titulo": "Unidad 4 - Ordenamiento Seleccion directa - burbuja - Insercion",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Ordenamiento Seleccion directa - burbuja - Insercion",
+        "enlace": "https://docs.google.com/document/d/1VQfNuOhRfdoem9rXvGaQ39Yp0v-sLf8W/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "resumen",
+        "titulo": "Unidad 5 - matrices",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Unidad 5 - matrices resumen",
+        "enlace": "https://docs.google.com/document/d/1uB9PZOY-668jnWkd_B8Dp3mZSnQdxOrP/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "resumen",
+        "titulo": "Unidad 5 - PHYTON TUPLAS",
+        "profesor": "........",
+        "descripcion": "Descripcion: Unidad 5 - PHYTON TUPLAS resumen",
+        "enlace": "https://docs.google.com/document/d/1G5agSpxEwCwFSyDkK50cirExXhKcJwjB/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "resumen",
+        "titulo": "Unidad 6 -Sistemas de Numeracion - Resumen de Teoria II",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Unidad 6 -Sistemas de Numeracion - Resumen de Teoria II",
+        "enlace": "https://docs.google.com/document/d/1zOsb-8DDdbMaSSUjqA0tCQOU5F02evKE/edit?usp=sharing&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "resumen",
+        "titulo": "Unidad 6 - Sistemas de Numeracion - Resumen de Teoria I",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Unidad 6 - Sistemas de Numeracion - Resumen de Teoria I",
+        "enlace": "https://docs.google.com/document/d/1f13acQ2nG-JCEOSTc7dQlDcSnYD4Iz0U/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "resumen",
+        "titulo": "Unidad 6 -Algebra_de_Boole",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Unidad 6 - -Algebra_de_Boole resumen",
+        "enlace": "https://docs.google.com/document/d/1caiTGYrKnCHrBmAlGjBb-jV7_EI2UmES/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+
+    {
+        "tipo": "parciales",
+        "titulo": "Parcial 1 2018",
+        "profesor": "Profesor:........",
+        "descripcion": "Descripcion: Parcial 1 2018",
+        "enlace": "https://docs.google.com/document/d/1yQM75HiJb60dkZSfu4e3vHFf1MrrgXDS/edit?usp=sharing&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Parcial 1 2017",
+        "profesor": "Profesor:........",
+        "descripcion": "Descripcion: Parcial 1 2017",
+        "enlace": "https://docs.google.com/document/d/17Jqf6jJCMq810LhF6MP-bc7QpfMkGhIW/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Parcial 1 2016",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Parcial 1 2016",
+        "enlace": "https://docs.google.com/document/d/1xZwCcafurV_XMpdy0SjlFssAbfXYWy_O/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Parcial 1 2015",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Parcial 1 2015",
+        "enlace": "https://docs.google.com/document/d/1t5HVhGvq6v2yHcUmQD1vIZrE0RgBfbcd/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Parcial 1 2014",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Parcial 1 2014",
+        "enlace": "https://docs.google.com/document/d/1HDwg9BK-QiUgrcl93SDesTwIwgP4vvWg/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Parcial 2 2015",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Parcial 2 2015",
+        "enlace": "https://docs.google.com/document/d/1YL6fmi2wxz5Dm-U_dAS1s11kn9P63P_A/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Parcial 2 2014",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Parcial 2 2014",
+        "enlace": "https://docs.google.com/document/d/1JN4YM4YYLkG5nMKn6g6ieNfftw1F_f-V/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Parcial 2 2013",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Parcial 2 2013",
+        "enlace": "https://docs.google.com/document/d/1wQwyIodlq8_J_BG0QoqT_CoTEGRqCNx7/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Parcial 2 2012",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Parcial 2 2012",
+        "enlace": "https://docs.google.com/document/d/1jW44jkkT5-YJN86mv2AFgu5woK1PV6QC/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Rec Parcial 2 - 2011",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Rec Parcial 2 - 2011",
+        "enlace": "https://docs.google.com/document/d/1vUL5s3_c8OQaslzyDCHe7_doW5kpcPYv/edit?usp=sharing&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Rec Parcial 2 - 2015",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Rec Parcial 2 - 2015",
+        "enlace": "https://docs.google.com/document/d/1CxF1ybkiMREEM8ekdK4JpHGqGaFcAHEl/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Rec Parcial 2 - 2014",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Rec Parcial 2 - 2014",
+        "enlace": "https://docs.google.com/document/d/1LsLfrN1k9U70B3ewFoYYY9mD7ZVw-2LC/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Rec Parcial 2 - 2013",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Rec Parcial 2 - 2013",
+        "enlace": "https://docs.google.com/document/d/11s6raI1qeqN6harmQW_0VXto07glpQWw/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Rec Parcial 2 - 2012",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Rec Parcial 2 - 2012",
+        "enlace": "https://docs.google.com/document/d/1oCFBvzSVTljJ-USwK3SoJfYVmBxan0vQ/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Rec Parcial 1 - 2018",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Rec Parcial 1 - 2018",
+        "enlace": "https://docs.google.com/document/d/1IGkjmKuTcdQwYdaT7MeMqgIQoAIbtNpu/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Rec Parcial 1 - 2017",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Rec Parcial 1 - 2017",
+        "enlace": "https://docs.google.com/document/d/1xKxq7mliM5ZqMqqgr5sePobtRbjqb99k/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Rec Parcial 1 - 2016",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Rec Parcial 1 - 2016",
+        "enlace": "https://docs.google.com/document/d/1zOTWDESfulzn5jsWuXj58tb2fWWQKE8a/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Rec Parcial 1 - 2015",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Rec Parcial 1 - 2015",
+        "enlace": "https://docs.google.com/document/d/1e0NZormosYHUGsGW-4-47gGDLpYNkhyf/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "parciales",
+        "titulo": "Rec Parcial 1 - 2014",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Rec Parcial 1 - 2014",
+        "enlace": "https://docs.google.com/document/d/1BvbGEqHj101Z1OwavZU2wUe1PcBF2PPA/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+
+    {
+        "tipo": "trabajos_practicos",
+        "titulo": "Trabajo N°1. Ejercicios resueltos.",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Trabajo N°1. Ejercicios resueltos.",
+        "enlace": "https://docs.google.com/document/d/1uq0Kb22WkX4P-lsrZg041qBC0qigGECn/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+    {
+        "tipo": "trabajos_practicos",
+        "titulo": "Trabajo N°2. Ejercicios resueltos.",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Trabajo N°2. Ejercicios resueltos.",
+        "enlace": "https://docs.google.com/document/d/1f-v6kNx9HxRqAmD81jtLopF7kh4ABj4H/edit?usp=drive_link&ouid=101470661979458451405&rtpof=true&sd=true"
+    },
+
+    {
+        "tipo": "trabajos_practicos",
+        "titulo": "Trabajo Práctico Nº1",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Trabajo Práctico Nº1",
+        "enlace": "https://drive.google.com/file/d/1_8-GfJ6g2HYlkkmpK32TZDjovay2dU69/view?usp=drive_link"
+    },
+    {
+        "tipo": "trabajos_practicos",
+        "titulo": "Trabajo Practico N°2",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Trabajo Practico N°2",
+        "enlace": "https://drive.google.com/file/d/1R_TUTv5BEVXivV8JPDASidfEsykEXVkk/view?usp=drive_link"
+    },
+    {
+        "tipo": "trabajos_practicos",
+        "titulo": "Trabajo Practico N°3",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Trabajo Practico N°3 python",
+        "enlace": "https://drive.google.com/file/d/1hD4qSxrty-YmqDdcYC5MhpB8FK9Jrxth/view?usp=drive_link"
+    },
+    {
+        "tipo": "trabajos_practicos",
+        "titulo": "Trabajo Practico N°4",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Trabajo Practico N°4",
+        "enlace": "https://drive.google.com/file/d/1evuGm8MGv9CsV_mUkjMeQu0gOGoNZw4d/view?usp=drive_link"
+    },
+    {
+        "tipo": "examen",
+        "titulo": "Modelo de un final tomado",
+        "profesor": "Profesor: ........",
+        "descripcion": "Descripcion: Modelo de un final tomado",
+        "enlace": "https://drive.google.com/file/d/1UzEWlQfagzFw-u_MDJ29DDbE2pKjciiu/view?usp=drive_link"
+    }
+]

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stilos/styleprofes.css">
+    <link rel="stylesheet" type="text/css" href="stilos/stylesMenEncPie.css">
+    <title>Profesores</title>
+</head>
+
+<body>
+    <script src="javascript/menu.js"></script> <!-- SE GENERA EL MENU DINAMICAMENTE CON LA PLANTILLA-->
+
+    <main>
+        
+        <div class="banner-container">
+            <img src="./img/profesores.PNG" alt="Profesores">
+        </div>
+        <div class="title">
+            <h1>Profesores & Tutores</h1>
+            <p>¿Estás listo para llevar tu aprendizaje al siguiente nivel? En nuestra plataforma, te brindamos acceso a una selección de profesores altamente cualificados y apasionados por enseñar. Ya sea que estés buscando mejorar tus habilidades académicas, explorar nuevos campos de conocimiento o simplemente aprender algo nuevo por diversión.</p>
+        </div>
+        
+        <nav class="barrabusqueda">
+            <input class="form-control buscarAsignatura" list="datalistOptions" id="exampleDataList"
+                placeholder="Buscar Asignatura:">
+            <datalist id="datalistOptions">
+                <option value="Matemáticas">
+                <option value="Ingles">
+                <option value="programacion">
+                <option value="economia">
+                <option value="algoritmica">
+                <option value="derecho">
+                <option value="finanzas publica">
+                <option value="contabilidad">
+                    <!-- y mas -->
+            </datalist>
+        </nav>
+        <!-- Contenedor de los teachers generados dinámicamente -->
+        <div class="container" id="documentos-container"></div>
+        <!-- Los documentos se generarán aquí dinámicamente con JavaScript -->
+        <p class="mensaje-sin-resultado">No se encontró ninguna asignatura que coincida.</p>
+
+    </main>
+    <div class="estacio"></div>
+    <script src="javascript/footer.js"></script>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="javascript/teachers.js"></script>
+    <script src="javascript/filtro_teachers.js"></script>
+</body>
+
+</html>

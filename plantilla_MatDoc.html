@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="stilos/documentos.css">
+    <link rel="stylesheet" type="text/css" href="stilos/stylesMenEncPie.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <title>Carreras</title>
+</head>
+<body class="body2">
+    <script src="javascript/menu.js"></script> <!-- SE GENERA EL MENU DINAMICAMENTE CON LA PLANTILLA-->
+    <!-- Contenedor del menú desplegable -->
+    <div class="filtro-dropdown">
+        <button class="filtro-toggle" id="filtro-toggle">Filtros</button>
+        <div class="filtro-content" id="filtro-content">
+            <button class="filtro filtro-resumen" data-tipo="resumen">Resúmenes</button>
+            <button class="filtro filtro-examen" data-tipo="examen">Exámenes</button>
+            <button class="filtro filtro-parciales" data-tipo="parciales">Parciales</button>
+            <button class="filtro filtro-trabajos" data-tipo="trabajos_practicos">Trabajos Practicos</button>
+            <button class="filtro filtro-todos" data-tipo="todos">Mostrar todos</button>
+        </div>
+    </div>
+    <!-- Botones de filtro para pantallas grandes -->
+    <div class="filtro-buttons">
+        <button class="filtro filtro-resumen" data-tipo="resumen">Resúmenes</button>
+        <button class="filtro filtro-examen" data-tipo="examen">Exámenes</button>
+        <button class="filtro filtro-parciales" data-tipo="parciales">Parciales</button>
+        <button class="filtro filtro-trabajos" data-tipo="trabajos_practicos">Trabajos Practicos</button>
+        <button class="filtro filtro-todos" data-tipo="todos">Mostrar todos</button>
+    </div>
+    <!-- Mensaje para cuando no se encuentren elementos -->
+    <div class="mensaje-vacio" style="display: none;">No se encontraron elementos que coincidan con el filtro seleccionado.</div>
+    <!-- Contenedor de documentos generados dinámicamente -->
+    <div id="documentos-container"></div>
+    <a href="#" id="ir-arriba"><img src="imagenes/botones/boton.png" alt="Ir Arriba"></a>
+
+    <script src="javascript/footer.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="javascript/btn_arriba.js"></script>
+    <script src="javascript/filtro.js"></script>
+    <script src="javascript/plantilla_documentos.js"></script>
+</body>
+</html>
